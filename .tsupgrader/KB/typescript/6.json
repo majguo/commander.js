@@ -1,0 +1,1 @@
+[[{"Pattern":"let exitCode = process\\.exitCode \\|\\| 0;","Replacement":"let exitCode = Number(process.exitCode) || 0;"}]]
